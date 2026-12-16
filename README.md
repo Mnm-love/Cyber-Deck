@@ -7,7 +7,6 @@ A custom Raspberry Pi cyberdeck enclosure featuring an OpenSCAD parametric desig
 <img width="638" height="541" alt="image" src="https://github.com/user-attachments/assets/827f7722-1778-4ed2-9f4d-6e165c0e1437" />
 Cyber-deck preview image
 
-> **Coming soon:** rendered enclosure preview.
 
 ## Included Files
 
