@@ -12,7 +12,7 @@ A custom Raspberry Pi cyberdeck enclosure featuring an OpenSCAD parametric desig
 
 - [`Cyberdeck stl.stl`](Cyberdeck%20stl.stl) — STL mesh ready for a slicer.
 - [`cyberdeck (1).scad`](cyberdeck%20%281%29.scad) — editable parametric 3D model.
-- `Raspberry-Pi.pdf` — assembly or wiring documentation *(to be added)*.
+- [`raspberry-pi-cyberdeck-system-wiring-schematic.pdf`](raspberry-pi-cyberdeck-system-wiring-schematic.pdf) — Raspberry Pi cyberdeck system wiring schematic.
 
 ## Overview
 
@@ -29,9 +29,9 @@ This repository contains the hardware enclosure design for a Raspberry Pi cyberd
 
 Open `cyberdeck (1).scad` in [OpenSCAD](https://openscad.org/) to modify the model. You can then render it and export an updated STL for printing.
 
-## Assembly
+## Assembly and Wiring
 
-Detailed Raspberry Pi mounting and wiring instructions will be published in `Raspberry-Pi.pdf` when it is added to the repository.
+Review [`raspberry-pi-cyberdeck-system-wiring-schematic.pdf`](raspberry-pi-cyberdeck-system-wiring-schematic.pdf) for the Raspberry Pi mounting and wiring layout.
 
 ## Contributing
 
